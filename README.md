@@ -18,7 +18,7 @@ package main
 import (
 	"fmt"
 	"time"
-	"github.com/leziropav/tanu-kit-golang/engine"
+	"github.com/leziropav/tanu-kit-golang-engine"
 )
 
 func main() {
@@ -42,7 +42,7 @@ func main() {
 	eng.Start(func() {
 		fmt.Println("Tick-tock running at:", time.Now().Format("15:04:05"))
 	})
-	}
+}
 ```
 
 ## License
